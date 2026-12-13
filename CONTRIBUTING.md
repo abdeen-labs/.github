@@ -34,10 +34,6 @@ Repositories that are not public yet do not accept external contributions.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/seal-roundel-chalk.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/seal-roundel-carbon.svg">
-  <img src="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/seal-roundel-chalk.svg" alt="Abdeen Labs roundel seal" width="72" height="72">
-</picture>
+<img src="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/seal-roundel-red.svg" alt="Abdeen Labs roundel seal" width="72" height="72">
 
 </div>

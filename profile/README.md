@@ -29,10 +29,6 @@ Repositories may remain private while they are being prepared. They become publi
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/seal-roundel-chalk.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/seal-roundel-carbon.svg">
-  <img src="assets/seal-roundel-chalk.svg" alt="Abdeen Labs roundel seal" width="72" height="72">
-</picture>
+<img src="assets/seal-roundel-red.svg" alt="Abdeen Labs roundel seal" width="72" height="72">
 
 </div>
