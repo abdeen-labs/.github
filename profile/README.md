@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/lockup-light.svg">
-  <img src="assets/lockup-dark.svg" alt="Abdeen Labs" width="205" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-unboxed-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/lockup-unboxed-light.svg">
+  <img src="assets/lockup-unboxed-dark.svg" alt="Abdeen Labs" width="194" height="26">
 </picture>
 
 **Private software. Clear boundaries.**

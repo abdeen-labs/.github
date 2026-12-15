@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-light.svg">
-  <img src="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-dark.svg" alt="Abdeen Labs" width="205" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-unboxed-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-unboxed-light.svg">
+  <img src="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-unboxed-dark.svg" alt="Abdeen Labs" width="194" height="26">
 </picture>
 
 </div>
