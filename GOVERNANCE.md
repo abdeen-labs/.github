@@ -39,6 +39,10 @@ These documents change the way everything else does: by pull request, decided in
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/seal-roundel-red.svg" alt="Abdeen Labs roundel seal" width="72" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/seal-roundel-chalk.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/seal-roundel-carbon.svg">
+  <img src="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/seal-roundel-chalk.svg" alt="Abdeen Labs roundel seal" width="72" height="72">
+</picture>
 
 </div>
