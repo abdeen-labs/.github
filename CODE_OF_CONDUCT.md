@@ -1,14 +1,8 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-unboxed-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-unboxed-light.svg">
-  <img src="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/lockup-unboxed-dark.svg" alt="Abdeen Labs" width="194" height="26">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/banner-github-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/banner-github-light.svg">
+  <img src="https://raw.githubusercontent.com/abdeen-labs/.github/main/profile/assets/banner-github-dark.svg" alt="Abdeen Labs — Private software. Clear boundaries." width="100%">
 </picture>
-
-</div>
-
----
 
 # Code of Conduct
 
