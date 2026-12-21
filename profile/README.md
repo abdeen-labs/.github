@@ -14,6 +14,14 @@ Local voice AI for the Mac. Text to speech, voice cloning, voice design, voice c
 
 [encore.abdeen.dev](https://encore.abdeen.dev)
 
+## Yoink
+
+<a href="https://yoink.abdeen.dev"><img src="assets/products/yoink.webp" alt="Yoink — Instant-replay clipper for Windows 11" width="100%"></a>
+
+Instant-replay clipper for Windows 11. Keeps the last 5 to 600 seconds in memory and saves an MP4 on a hotkey, with separate Game, Comms, and Mic tracks. Includes a clip library, editor, and export to a chosen file size.
+
+[yoink.abdeen.dev](https://yoink.abdeen.dev)
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -53,7 +61,7 @@ Local voice AI for the Mac. Text to speech, voice cloning, voice design, voice c
     <td width="50%" valign="top">
       <a href="https://pocketful.abdeen.dev"><img src="assets/products/pocketful.webp" alt="Pocketful — Apple Wallet passes" width="100%"></a>
       <h3>Pocketful</h3>
-      <p>Create Apple Wallet passes with an AI agent and send them to your iPhone through Hark.</p>
+      <p>Create Apple Wallet passes with an AI agent and send them to your iPhone through Hark. Pocketful is an internal Abdeen Labs tool with public source.</p>
       <p><a href="https://pocketful.abdeen.dev">pocketful.abdeen.dev</a></p>
     </td>
   </tr>
