@@ -13,6 +13,7 @@ Pull requests are welcome. Every change is reviewed before it merges.
 1. Keep each pull request focused. Separate unrelated changes.
 2. If a change affects storage, network access, analytics, or account requirements, update the product’s privacy details with it.
 3. Explain what changed and how you tested it. Include screenshots, recordings, or before-and-after examples when they help.
+4. Don’t list AI agents as commit authors or co-authors.
 
 ## Process
 
